@@ -711,7 +711,7 @@ class TropicalCycloneTrack:
             tmptime = datetime.strptime(self.gdf.datetime[ip], "%Y%m%d %H%M%S")
             vmax = self.gdf.vmax[ip]
             pc = self.gdf.pc[ip] 
-
+            cat = "N/A"
            
             # if vmax is NaN, set vmax to 1.0
             if np.isnan(vmax):
@@ -751,6 +751,7 @@ class TropicalCycloneTrack:
                 }
 
                 categories_slp = {
+                    1050.0: "LPA",
                     1000.0: "TD",
                     999.0: "TS",
                     988.0: "STS",
